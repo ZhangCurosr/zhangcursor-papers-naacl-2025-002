@@ -4,5 +4,30 @@
  "title": "Probe-Free-Low-Rank-Activation-Intervention",
  "token": "sk-ZGznq9xBq...",
  "created_at": "2026-08-13 07:12:18",
- "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-08-13/00b649cf-9167-461c-a0ac-7bf915c2e15c.zip"
+ "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-08-13/00b649cf-9167-461c-a0ac-7bf915c2e15c.zip",
+ "summarized": {
+  "model": "agnes-2.5-flash",
+  "at": "2026-09-01 16:59:35",
+  "chunks": 1,
+  "meta": {
+   "keywords": [
+    "激活干预",
+    "低秩优化",
+    "语言模型",
+    "TruthfulQA",
+    "可控生成",
+    "推理时干预"
+   ],
+   "field": "大语言模型可控生成与干预",
+   "innovations": [
+    "提出无探针的低秩激活干预框架，避免分类器训练开销",
+    "构建椭球体区域模型并结合外推策略缓解小样本偏差",
+    "推导Mahalanobis距离下解析投影，将干预训练转化为光滑优化问题"
+   ],
+   "benchmarks": [
+    "TruthfulQA",
+    "Toxic Comments Classification Challenge"
+   ]
+  }
+ }
 }

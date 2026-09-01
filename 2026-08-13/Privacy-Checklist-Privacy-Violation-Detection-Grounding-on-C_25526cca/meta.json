@@ -4,5 +4,28 @@
  "title": "Privacy-Checklist-Privacy-Violation-Detection-Grounding-on-C",
  "token": "sk-gD7m2ian9...",
  "created_at": "2026-08-13 07:13:28",
- "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-08-13/b0061425-a4d3-4590-83f6-494e1104c0d5.zip"
+ "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-08-13/b0061425-a4d3-4590-83f6-494e1104c0d5.zip",
+ "summarized": {
+  "model": "agnes-2.5-flash",
+  "at": "2026-09-01 16:59:31",
+  "chunks": 1,
+  "meta": {
+   "keywords": [
+    "上下文完整性",
+    "隐私检测",
+    "检索增强生成",
+    "大语言模型",
+    "法律推理",
+    "知识库构建"
+   ],
+   "field": "隐私计算与AI安全",
+   "innovations": [
+    "将隐私违规检测转化为基于CI理论的LLM上下文推理问题",
+    "构建首个覆盖HIPAA全量规范的可扩展Privacy Checklist知识基础"
+   ],
+   "benchmarks": [
+    "HIPAA法庭案例（真实与合成）"
+   ]
+  }
+ }
 }

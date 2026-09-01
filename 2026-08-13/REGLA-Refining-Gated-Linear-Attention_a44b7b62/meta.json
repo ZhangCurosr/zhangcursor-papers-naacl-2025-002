@@ -4,5 +4,33 @@
  "title": "REGLA-Refining-Gated-Linear-Attention",
  "token": "sk-ZGznq9xBq...",
  "created_at": "2026-08-13 07:12:21",
- "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-08-13/7f8f7896-956e-4338-869b-c1052281521b.zip"
+ "result_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-08-13/7f8f7896-956e-4338-869b-c1052281521b.zip",
+ "summarized": {
+  "model": "agnes-2.5-flash",
+  "at": "2026-09-01 16:59:36",
+  "chunks": 1,
+  "meta": {
+   "keywords": [
+    "线性注意力",
+    "门控机制",
+    "大语言模型",
+    "高效注意力",
+    "特征映射"
+   ],
+   "field": "高效序列建模",
+   "innovations": [
+    "提出有界指数特征映射及方差缩减缩放因子",
+    "引入Refine Gate机制缓解门控饱和问题",
+    "系统分析归一化层在有界特征映射下的必要性"
+   ],
+   "benchmarks": [
+    "WikiText-103",
+    "BoolQ",
+    "PIQA",
+    "HellaSwag",
+    "Winogrande",
+    "TruthfulQA"
+   ]
+  }
+ }
 }
